@@ -1,0 +1,17 @@
+.next
+node_modules
+public
+*.md
+*.svg
+*.eot
+*.ttf
+*.woff
+*.woff2
+tailwind.config.js
+postcss.config.js
+build
+.cache
+package-lock.json
+next-env.d.ts
+next.config.ts
+yarn.lock
